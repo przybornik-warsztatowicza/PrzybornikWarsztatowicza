@@ -10,7 +10,8 @@ skrywa.
 2. [Dysk Google z plikami IMG z "Przygód Reksia".](https://drive.google.com/drive/folders/1z0M8z1urpdIzxrJz_9HS-bBTSaxNMXXR)
 3. [Rekskrypcja.](https://docs.google.com/spreadsheets/d/1BXuMp7Up4hjnd4VAY7lZmCvyni14bAhkc8t8yWohowY/edit?gid=0#gid=0)
 4. [Playlista z tutorialami modowania "Przygód Reksia".](https://www.youtube.com/playlist?list=PL2yH5_nRkFqxJJwoFAuDhx_a2b2HN220_)
-5. [Andrzem (służy do wyciągania plików ANN i IMG - to samo co w punktach 1 i 2).](https://github.com/mysliwy112/AM-transcoder)
+5. [Andrzem (służy do wyciągania plików ANN i IMG - to samo, co w punktach 1 i 2).](https://github.com/mysliwy112/AM-transcoder)
+6. [Anndrew (przeglądarkowa wersja Andrzema - to samo, co w punkcie 5).](https://dove6.github.io/anndrew-gui/)
 
 ## ☝️🤓 ZASADY KORZYSTANIA 🤓☝️
 Pamiętaj, aby korzystając z plików wyjętych z gier, wspomnieć
